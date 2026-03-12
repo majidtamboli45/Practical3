@@ -118,7 +118,7 @@ The dashboard tracks:
 
 ## 👨‍💻 Author
 
-**Saniya Maner**
+**Majid Tamboli **
 
 * GitHub: https://github.com/saniyamaner786
 * LinkedIn: Add your LinkedIn here
